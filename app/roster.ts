@@ -309,4 +309,11 @@ export const roster: Athlete[] = [
     details: ["6'3\"", "280 lbs", "Junior", "Western Carolina"],
     image: "/athlete-vanier-baptiste.jpg",
   },
+  {
+    name: "Khalil Daniels",
+    position: "LB",
+    group: "LB",
+    details: ["6'3\"", "215 lbs", "Sophomore", "Robert Morris", "Columbus, Ohio"],
+    image: "/athlete-khalil-daniels.jpg",
+  },
 ];
