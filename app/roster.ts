@@ -353,4 +353,11 @@ export const roster: Athlete[] = [
     details: ["6'3\"", "Faulkner", "24 rec · 492 yds · 5 TD", "4.4 40 (reported)"],
     image: "/athlete-tomon-felton.jpg",
   },
+  {
+    name: "Noel Norman-Williams",
+    position: "OLB / Hybrid",
+    group: "LB",
+    details: ["6'0\"", "220 lbs", "Shepherd", "43 tackles · 5 TFL · 2 sacks · 1 INT", "3.4 GPA"],
+    image: "/athlete-noel-norman-williams.jpg",
+  },
 ];
