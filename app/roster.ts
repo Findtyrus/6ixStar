@@ -302,4 +302,11 @@ export const roster: Athlete[] = [
     details: ["6'5\"", "255 lbs", "55 tackles · 10.5 TFL · 4 sacks · 4 FF · 2 FR"],
     image: "/athlete-moe-webster.jpg",
   },
+  {
+    name: "Vanier Baptiste III",
+    position: "DL",
+    group: "DL",
+    details: ["6'3\"", "280 lbs", "Junior", "Western Carolina"],
+    image: "/athlete-vanier-baptiste.jpg",
+  },
 ];
