@@ -316,4 +316,10 @@ export const roster: Athlete[] = [
     details: ["6'3\"", "215 lbs", "Sophomore", "Robert Morris", "Columbus, Ohio"],
     image: "/athlete-khalil-daniels.jpg",
   },
+  {
+    name: "Nijay Gay",
+    details: ["Hampton", "HBCU Freshman All-American", "72.0 PFF grade", "38 tackles · 5 TFL · 2 INT · 4 PBU", "500+ snaps", "3 years of eligibility"],
+    x: "5hoopin",
+    image: "/athlete-nijay-gay.jpg",
+  },
 ];
