@@ -360,4 +360,11 @@ export const roster: Athlete[] = [
     details: ["6'0\"", "220 lbs", "Shepherd", "43 tackles · 5 TFL · 2 sacks · 1 INT", "3.4 GPA"],
     image: "/athlete-noel-norman-williams.jpg",
   },
+  {
+    name: "MarShawn Ferguson Jr.",
+    position: "WR",
+    group: "Skill",
+    details: ["5'10\"", "185 lbs", "Hampton", "57 rec · 525 yds · 2 TD"],
+    image: "/athlete-marshawn-ferguson.jpg",
+  },
 ];
