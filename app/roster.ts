@@ -367,4 +367,11 @@ export const roster: Athlete[] = [
     details: ["5'10\"", "185 lbs", "Hampton", "57 rec · 525 yds · 2 TD"],
     image: "/athlete-marshawn-ferguson.jpg",
   },
+  {
+    name: "EJ Teah",
+    position: "FS / SS",
+    group: "DB",
+    details: ["6'0\"", "200 lbs", "Ashland", "196 tackles · 4 INT · 19 PBU · 6 TFL", "2x all-conference DB", "2x GMAC champion", "Team captain"],
+    image: "/athlete-ej-teah.jpg",
+  },
 ];
