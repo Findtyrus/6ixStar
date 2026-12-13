@@ -374,4 +374,12 @@ export const roster: Athlete[] = [
     details: ["6'0\"", "200 lbs", "Ashland", "196 tackles · 4 INT · 19 PBU · 6 TFL", "2x all-conference DB", "2x GMAC champion", "Team captain"],
     image: "/athlete-ej-teah.jpg",
   },
+  {
+    name: "Aaziah Scott",
+    position: "DL",
+    group: "DL",
+    details: ["6'2\"", "265 lbs", "Stonehill", "28 tackles · 6 TFL · 5.5 sacks", "5 QB hits · 2 blocked FG", "2 years of eligibility"],
+    x: "aaziahscott92",
+    image: "/athlete-aaziah-scott.jpg",
+  },
 ];
