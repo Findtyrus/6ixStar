@@ -386,7 +386,7 @@ export const roster: Athlete[] = [
     name: "Gabriel Williams",
     position: "DL",
     group: "DL",
-    details: ["6'3\"", "300 lbs", "Sophomore", "41 tackles · 2 sacks · 1 INT · 2 FR", "All-conference"],
+    details: ["6'3\"", "300 lbs", "Sophomore", "Ouachita Baptist", "41 tackles · 2 sacks · 1 INT · 2 FR", "All-conference"],
     image: "/athlete-gabriel-williams.jpg",
   },
 ];
