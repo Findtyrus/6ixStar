@@ -389,4 +389,11 @@ export const roster: Athlete[] = [
     details: ["6'3\"", "300 lbs", "Sophomore", "Ouachita Baptist", "41 tackles · 2 sacks · 1 INT · 2 FR", "All-conference"],
     image: "/athlete-gabriel-williams.jpg",
   },
+  {
+    name: "Sadonnie Gay",
+    position: "SCB / OLB",
+    group: "DB",
+    details: ["6'1\"", "200 lbs", "Bethune-Cookman", "FIU transfer", "30 tackles · 6 TFL · 4 sacks", "2 FF · 2 PBU", "86.5 pass rush grade · #23 in the country", "2 years of eligibility"],
+    image: "/athlete-sadonnie-gay.jpg",
+  },
 ];
